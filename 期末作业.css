@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+/* 头部导航 */
+body{
+    background-image: url(./photo/home-bg.jpg);
+    background-attachment: fixed;
+    background-size: 100%;
+}
+.head{
+    margin: 0 auto;
+}
+
+.nav{
+    width: 1750px;
+    height: 210px;
+    margin: 0 auto;
+   
+    background: url(./photo/logo.png) no-repeat center left;
+    padding: 70px 0 0 750px;
+}
+
+.nav span{
+    font-size: 40px;
+    margin: auto;
+    padding: 500px 60px;
+}
+/* 展示1 */
+.show1{
+    width: 1300px;
+    height: 670px;
+    display: flex;
+    margin: 0 auto;
+}
+.jieshao{
+    font-size: 22px;
+    border-right: 10px;
+    color: #fff;
+}
+/* 展示2 */
+.show2{
+    display: flex;
+    width: 1950px;
+    height: 6800px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.yinyong{
+    width: 800px;
+    height: 600px;
+    background-color: black;
+}
+/* 底部 */
+.footer {
+    background: #272727;
+    padding: 60px 0 27px;
+    color: #b4b3b8;
+    min-height: 341px;
+    box-sizing: border-box;
+    line-height: 1.5;
+}
+.wrap {
+    width: 1258px;
+    height: 100%;
+    margin: 0 auto;
+    position: relative;
+}
+.suds-mod {
+    position: relative;
+    display: inline-block;
+    font-size: 20px;
+    margin-bottom: 30px;
+    margin-top: 0;
+    width: 80px;
+}
+.nav_foot {
+    margin-top: 20px;
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+    font-size: 30px;
+}
